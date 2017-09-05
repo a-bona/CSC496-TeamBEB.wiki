@@ -1,0 +1,3 @@
+I provided recommendations for everything in Milestone 1. We have agreed on all points but the group meeting time, which is becoming complicated due to timezone differences and work schedules.  
+
+In addition, I have created the GitHub repo, invited all group members, setup Git on my own computer and learned Git through a couple video tutorials and a codecademy course. I offered help to any group members that still need to setup git and learn how to use it.
