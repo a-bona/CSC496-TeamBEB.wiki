@@ -1,0 +1,3 @@
+Milestone 1: For this week we have set up our slack channel, github repo and hangouts for the video conferences that we are going to have every Thursday. I think that Aaron did a great job being the first one to propose all the milestone 1 optional answers. 
+
+Also, for the Github repo, Katelyn showed us a codeacademy course to learn a little bit more about it. I expect to have a video conference meeting this afternoon and contribute for the next steps. 
