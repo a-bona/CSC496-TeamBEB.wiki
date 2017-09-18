@@ -27,3 +27,5 @@ Store/track/search employee information and interaction (e.g. contact, assignmen
 Store/track/search applicant information and interaction (e.g. contact, background)
 Store/track/search jobs
 Scheduling 
+
+![](http://www.chartingyourfinancialfuture.com/wp-content/uploads/2015/06/woman-portfolio-manager1.jpg)
