@@ -11,3 +11,7 @@ I installed visual studio 2017 and also add some extensions like the Windows Uni
 We are going to meet every Thursday but I think that we will meet today to talk a little bit more about the project.
 
 Also, I have been reading all the information Aaron has been posting on Slack and I think I have a better idea of it.
+
+Milestone 3: 
+
+So for this week we had a video conference meeting. Aaron did a really good job showing me all the documentation and basically how the project is going to be. Katelyn and I agreed with his ideas about how the project should look and work. Now, we have a document with information on how to start with the project and we are going to go from there. We are going to make that document bigger with our ideas. Also, I am happy we are going to start to set up Visual Studio and start with the design of the app. 
