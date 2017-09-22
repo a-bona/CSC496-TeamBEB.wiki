@@ -13,3 +13,12 @@ Personally, I did research on the Universal Windows Platform, and on staffing co
 This week we had a video chat meeting, and I think it went really well. Aaron made a document that I was able to see in person, and we tried to show Erik over the video. We both really liked the design, and the progress thus far. Aaron also did a good job hitting some points in the document that he was more familiar with than we were. I think Aaron is doing a great job trying to explain his proposal to us, so that we can work toward his vision.
 
 I think next week the goal is to potentially implement some pages in Visual Studios, and keep moving forward with our progression for the project.
+
+## Milestone 4 9/17/17-9/22/17
+This week a video meeting was held like normal. It was short because the group felt like everything was essentially done for this milestone. During this meeting it was decided since Aaron did the last milestone on his own, that each group member would take one milestone to even out the workload. However, we would still consult one another to make sure the group stays on the same page.
+
+Personal Accomplishments this week: Aaron's document set a basis for design of the pages. After looking over those, slight changes were made to provide the Jobs and Customers pages. Additionally, the schedule and settings pages were created.
+
+Group Goals for next Week: Continue progression in the project. Alter the designs slightly to provide more detail (if needed) in order to meet the next milestone.
+
+Personal Goals for next Week: This milestone was greatly detailed instead of just the rough design that was needed, so next week the workload should be decreased. Altering pages may occur, and help to Erik will be provided to assist in this. Knowledge gained in uploading and altering these pages will be extremely useful as the group progresses with the project. The individual goals set here are to help the group in whatever is needed to be successful.
