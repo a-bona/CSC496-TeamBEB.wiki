@@ -1,8 +1,6 @@
 Below is the basic structure of the application. There are navigation tools on the "Dashboard", "Employees", "Customers", "Jobs", "Schedule", and "Settings" pages. This allows for easy navigation between these six pages.
 
-
 ![](https://user-images.githubusercontent.com/31325842/30761175-ec3859ec-9fa2-11e7-83cf-aae3e73d8634.png)
-
 
 The first page the user will see when the application opens is the login page.
 
@@ -18,6 +16,15 @@ The Employee page displays every employee that is in the system alphabetically. 
 
 ![](https://user-images.githubusercontent.com/31325842/30762912-907d5c36-9fa9-11e7-8ce4-f8d756022c4a.png)
 
-When the user clicks on a certain employee's name the Employee Master will load.
+When the user clicks on a certain employee's name the Employee Master page will load with information about that particular customer.
 
 ![](https://user-images.githubusercontent.com/31325842/30763012-f8479430-9fa9-11e7-98b0-4966f111649c.png)
+
+The Customer page displays every customer that is in the system alphabetically. When the "+" icon is clicked it will take the user to a new mini page that will add a new customer to the system. Additionally, just like the Employees page, when the user clicks on a certain customer's name the Customer Master page will load with information about that particular customer.
+
+![](https://user-images.githubusercontent.com/31325842/30762932-a60749b8-9fa9-11e7-9479-56745100ab59.png)
+
+The Job page displays every job that is in the system alphabetically. When the "+" icon is clicked it will take the user to a new mini page that will add a new job to the system. Additionally, just like the Employees page, when the user clicks on a certain job the Job Master page will load with information about that particular job.
+
+![](https://user-images.githubusercontent.com/31325842/30762943-b4d8550e-9fa9-11e7-8e4b-b5e86a6e7adb.png)
+
