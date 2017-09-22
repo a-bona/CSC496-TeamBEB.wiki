@@ -16,7 +16,7 @@ The Employee page displays every employee that is in the system alphabetically. 
 
 ![](https://user-images.githubusercontent.com/31325842/30762912-907d5c36-9fa9-11e7-8ce4-f8d756022c4a.png)
 
-When the user clicks on a certain employee's name the Employee Master page will load with information about that particular customer.
+When the user clicks on a certain employee's name the Employee Master page will load with information about that particular employee.
 
 ![](https://user-images.githubusercontent.com/31325842/30763012-f8479430-9fa9-11e7-98b0-4966f111649c.png)
 
@@ -28,3 +28,10 @@ The Job page displays every job that is in the system alphabetically. When the "
 
 ![](https://user-images.githubusercontent.com/31325842/30762943-b4d8550e-9fa9-11e7-8e4b-b5e86a6e7adb.png)
 
+The Schedule page will be a visualization of events going on. When the "+" icon is clicked it will take the user to a new mini page that will add a new event to the schedule.
+
+![](https://user-images.githubusercontent.com/31325842/30762964-c9ce1958-9fa9-11e7-8efa-e8f4421dc48d.png)
+
+The Settings page is a simple page that allows the user to change specifc things within the application.
+
+![](https://user-images.githubusercontent.com/31325842/30762983-d7d42862-9fa9-11e7-81fc-4170a8dd7f11.png)
