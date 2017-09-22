@@ -17,8 +17,8 @@ I think next week the goal is to potentially implement some pages in Visual Stud
 ## Milestone 4 9/17/17-9/22/17
 This week a video meeting was held like normal. It was short because the group felt like everything was essentially done for this milestone. During this meeting it was decided since Aaron did the last milestone on his own, that each group member would take one milestone to even out the workload. However, we would still consult one another to make sure the group stays on the same page.
 
-Personal Accomplishments this week: Aaron's document set a basis for design of the pages. After looking over those, slight changes were made to provide the Jobs and Customers pages. Additionally, the schedule and settings pages were created.
+Personal Accomplishments This Week: Aaron's document set a basis for design of the pages. After looking over those, slight changes were made to provide the Jobs and Customers pages. Additionally, the schedule and settings pages were created to mimic the style Aaron provided.
 
 Group Goals for next Week: Continue progression in the project. Alter the designs slightly to provide more detail (if needed) in order to meet the next milestone.
 
-Personal Goals for next Week: This milestone was greatly detailed instead of just the rough design that was needed, so next week the workload should be decreased. Altering pages may occur, and help to Erik will be provided to assist in this. Knowledge gained in uploading and altering these pages will be extremely useful as the group progresses with the project. The individual goals set here are to help the group in whatever is needed to be successful.
+Personal Goals for Next Week: This milestone was greatly detailed instead of just the rough design that was needed, so next week the workload should be decreased. Altering pages may occur, and help to Erik will be provided to assist in this. Knowledge gained in uploading and altering these pages will be extremely useful as the group progresses with the project. The individual goals set here are to help the group in whatever is needed to be successful.
