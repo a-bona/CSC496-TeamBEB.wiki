@@ -1,3 +1,17 @@
+9/22/17
+Team progression
+* Scheduling page, customer pages and a basic settings page have been designed. Prior to that we have designed the login, dashboard, employee and employee master pages.  
+* Our team discussed the work that needs to be completed, the timing of certain project components such as the color scheme, our ideas, and the best way to collaborate in order to spread work out among team members as equally as possible and get things done efficiently.  
+
+Individual Progression
+* The software will hold a lot of information for various types of customers. I have been listing each piece of information that will be stored, where it should go and the likely corresponding controls (e.g. textbox, combo box, etc). This will be helpful for adding necessary details to the UI and developing the database schema, which I am trying to create a rough design of in parallel. 
+* Researching free UI prototyping tools so we can have a complete polished design that is easy to understand. 
+
+Team Tasks for next week
+* Finish developing the list mentioned above. 
+* Review and further discuss UI ideas for certain pages.   
+* Complete the UI design. 
+
 9/18/17
 Team Progression
 * Discussed the project idea, preliminary UI outlines and UWP platform. 
