@@ -13,5 +13,13 @@ We are going to meet every Thursday but I think that we will meet today to talk 
 Also, I have been reading all the information Aaron has been posting on Slack and I think I have a better idea of it.
 
 Milestone 3: 
-
 So for this week we had a video conference meeting. Aaron did a really good job showing me all the documentation and basically how the project is going to be. Katelyn and I agreed with his ideas about how the project should look and work. Now, we have a document with information on how to start with the project and we are going to go from there. We are going to make that document bigger with our ideas. Also, I am happy we are going to start to set up Visual Studio and start with the design of the app. 
+
+Milestone 4:
+For this week we have clarify how we are going to work to make sure we turn in the group milestone in the right way. So, every week one person will do one and then we will rotate. I think this is a great idea because every single week one of use will have to do some individual homework and come up with new ideas and then we will share them in the video conferences. 
+Katelyn did this milestone group for this week and I will be the next one to do it.
+
+Also, we clarify how the design of the pages should look and I have some ideas as I already told my teammates in the video conference but I have been and still sick and I did not have time to post them but I will do it before I have to do the next Milestone. I will post all this ideas in Aaron's document so we just have to write in just one document. Also, I will write all the detailed design to have everything ready before we have to turn in Milestone 4.
+
+
+
