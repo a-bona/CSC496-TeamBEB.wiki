@@ -1,6 +1,8 @@
 Customer Master Main:
 ![](![customer_master_-_main](https://user-images.githubusercontent.com/31571941/31032192-684a6f1c-a55b-11e7-8e21-eca239017b75.png))
 
+
+
 Employee Master Assignments:
 ![employee_master_-_assignments](https://user-images.githubusercontent.com/31571941/31032208-776e2b6e-a55b-11e7-9141-70b71e7ff90d.png)
 
@@ -24,6 +26,26 @@ Jobs Master Assigned:
 
 Jobs Master Contact:
 ![jobs_master_-_contact](https://user-images.githubusercontent.com/31571941/31032421-32932d18-a55c-11e7-8013-0d8953ce4d9d.png)
+
+Detailed Design Structure:
+Contact
+	Employee ID
+First Name 
+Last Name 
+Primary Phone 
+Email Address 
+City 
+County 
+State Social Security Number (SSN)
+Availability [Drop down box with all combinations of first, second and third shift.] 
+Desired Rate of Pay
+
+
+Emergency Contact 
+First Name
+Last Name
+Phone
+
 
 Jobs Master Description:
 ![jobs_master_-_description](https://user-images.githubusercontent.com/31571941/31032438-3c38e38a-a55c-11e7-8ffc-5bd5b40b427e.png)
