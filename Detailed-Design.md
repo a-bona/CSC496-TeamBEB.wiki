@@ -8,6 +8,90 @@ Employee Master Assignments:
 
 Employee Master Background:
 ![employee_master_-_background](https://user-images.githubusercontent.com/31571941/31032232-8687a7f6-a55b-11e7-828e-1f5f1bc5fcdb.png)
+Detailed Design Structure:
+<br>
+Criminal history:
+<br>
+[TABLE]
+<br>
+* Conviction
+<br> 
+* Date
+<br>
+* Comments
+<br>
+[ADD CONVICTION] – Either same page or open up new page.
+<br>
+* Conviction
+<br>
+* Date
+<br>
+* Comments
+<br>
+Add conviction [BUTTON] 
+<br>
+Employment History 
+<br>
+[TABLE]
+<br>
+*Job Title
+<br>
+* Pay rate
+<br>
+* Employer
+<br>
+* Phone 
+<br>
+* City
+<br>
+* County
+<br>
+* State
+<br>
+Add Employer [BUTTON]. Either new page or somewhere on page. Enter the following info: 
+<br>
+* Job Title
+<br>
+* Pay rate
+<br>
+* Employer
+<br>
+* Phone 
+<br>
+* City
+<br>
+* County
+<br>
+* State
+<br>
+* Reference Allowed
+<br>
+Add Employer [button]
+<br>
+Click employer row to add/view references. Opens up new page: 
+<br>
+* Allowed - Checkbox
+<br>
+* Completed – Check box. 
+<br>
+* Date  - Textbox
+<br>
+* Contact Name – Textbox
+<br>
+* Contact Title – Textbox 
+<br>
+* Reference User– textbox for person who completed check. 
+<br>
+* Performance – Drop down box to select excellent, good, fair, poor. 
+<br>
+* Attitude - Drop down box to select excellent, good, fair, poor.
+<br>
+* Attendance - Drop down box to select excellent, good, fair, poor.
+<br>
+* Rehire – Drop down for yes, no. 
+<br>
+* Comments – Large textbox. 
+<br>
 
 Employee Master History:
 ![employee_master_-_history](https://user-images.githubusercontent.com/31571941/31032316-d67ec4f6-a55b-11e7-9d63-ee354e3261ef.png)
@@ -28,6 +112,7 @@ Jobs Master Contact:
 ![jobs_master_-_contact](https://user-images.githubusercontent.com/31571941/31032421-32932d18-a55c-11e7-8013-0d8953ce4d9d.png)
 
 Detailed Design Structure:
+<br>
 *Employee ID
 <br>
 *First Name
