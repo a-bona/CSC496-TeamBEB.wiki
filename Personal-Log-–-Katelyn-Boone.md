@@ -22,3 +22,16 @@ Personal Accomplishments This Week: Aaron's document set a basis for design of t
 Group Goals for next Week: Continue progression in the project. Alter the designs slightly to provide more detail (if needed) in order to meet the next milestone.
 
 Personal Goals for Next Week: This milestone was greatly detailed instead of just the rough design that was needed, so next week the workload should be decreased. Altering pages may occur, and help to Erik will be provided to assist in this. Knowledge gained in uploading and altering these pages will be extremely useful as the group progresses with the project. The individual goals set here are to help the group in whatever is needed to be successful.
+
+## Milestone 4.2 9/23/17-9/29/17
+This week the project has taken a turn. It was decided that we change to a web application instead of using the previous UWP. The group decided that it would be the best way to accomplish the project. The group is using MockFlow to design the pages for the application, and it was proposed that each group member takes particular pages.
+
+Erik: Login, Customer, Customer Master, Settings
+Aaron: Dashboard, Employee, Employee Master
+Katelyn: Schedule, Jobs, Jobs Master
+
+Personal Accomplishments: Completed the design for Schedule, Jobs, and Jobs Master pages.
+
+Group Goals for Next Week: Start the development phase for the application.
+
+Personal Goals for Next Week: Contribute to whatever is needed for the development phase of the application. The group wanted to complete one page together to get the basic structure/code of one page, and then break off to complete other pages independently.
