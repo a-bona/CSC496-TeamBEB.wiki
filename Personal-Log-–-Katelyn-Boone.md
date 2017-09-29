@@ -27,7 +27,9 @@ Personal Goals for Next Week: This milestone was greatly detailed instead of jus
 This week the project has taken a turn. It was decided that we change to a web application instead of using the previous UWP. The group decided that it would be the best way to accomplish the project. The group is using MockFlow to design the pages for the application, and it was proposed that each group member takes particular pages.
 
 Erik: Login, Customer, Customer Master, Settings
+
 Aaron: Dashboard, Employee, Employee Master
+
 Katelyn: Schedule, Jobs, Jobs Master
 
 Personal Accomplishments: Completed the design for Schedule, Jobs, and Jobs Master pages.
