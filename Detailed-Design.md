@@ -28,7 +28,22 @@ Jobs Master Contact:
 ![jobs_master_-_contact](https://user-images.githubusercontent.com/31571941/31032421-32932d18-a55c-11e7-8013-0d8953ce4d9d.png)
 
 Detailed Design Structure:
-Employee ID
+*Employee ID
+*First Name
+*Last Name
+*Primary Phone 
+*Email Address 
+*City 
+*County 
+*State Social Security Number (SSN)
+*Availability [Drop down box with all combinations of first, second and third shift.] 
+*Desired Rate of Pay
+
+
+*Emergency Contact 
+*First Name
+*Last Name
+*Phone
 
 
 Jobs Master Description:
