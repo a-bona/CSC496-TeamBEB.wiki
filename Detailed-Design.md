@@ -29,20 +29,31 @@ Jobs Master Contact:
 
 Detailed Design Structure:
 *Employee ID
+<br>
 *First Name
+<br>
 *Last Name
-*Primary Phone 
-*Email Address 
-*City 
-*County 
+<br>
+*Primary Phone
+<br>
+*Email Address
+<br>
+*City
+<br>
+*County
+<br>
 *State Social Security Number (SSN)
-*Availability [Drop down box with all combinations of first, second and third shift.] 
+<br>
+*Availability [Drop down box with all combinations of first, second and third shift.]
+<br>
 *Desired Rate of Pay
-
-
-*Emergency Contact 
+<br>
+*Emergency Contact
+<br>
 *First Name
+<br>
 *Last Name
+<br>
 *Phone
 
 
