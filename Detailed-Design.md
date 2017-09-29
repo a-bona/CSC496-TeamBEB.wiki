@@ -29,7 +29,7 @@ Jobs Master Contact:
 
 Detailed Design Structure:
 Contact
-	Employee ID
+Employee ID
 First Name 
 Last Name 
 Primary Phone 
@@ -39,7 +39,6 @@ County
 State Social Security Number (SSN)
 Availability [Drop down box with all combinations of first, second and third shift.] 
 Desired Rate of Pay
-
 
 Emergency Contact 
 First Name
