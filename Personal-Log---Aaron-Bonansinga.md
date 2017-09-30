@@ -1,3 +1,19 @@
+9/29/17
+# Individual Progress
+* Created document with most of the information that will be stored in the software along with detailed recommendations on how to store the info (e.g textbook, dropdown, table) and design all subpages. 
+* Purchased Mockflow.
+* Recommended list of tasks for each team member.
+* Created all employee pages, the dashboard, login and edited every other page on mockflow. 
+
+# Team progress
+* Created detailed UI for roughly 20 pages with the exception of minor subpages. 
+
+# Team Tasks
+* Further review and discuss how the software will work with regard to events(e.g clicking buttons, selecting rows), storage of information and responsiveness. 
+* Further review and discuss new platform, tools and languages (i.e. PHP, jquery, bootstrap, google platform, etc.) since we agreed to change last week. 
+* Setup XAMPP or MAMP testing environments if we haven't already. 
+
+
 9/22/17
 Team progression
 * Scheduling page, customer pages and a basic settings page have been designed. Prior to that we have designed the login, dashboard, employee and employee master pages.  
