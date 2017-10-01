@@ -11,7 +11,7 @@ This page will allow you to see a summary of information of Applicants, Jobs and
 Jobs:
 <br>
 This is the main page of Jobs. Here you will find jobs offers with a detailed information of Company name and City.
-![jobs](https://user-images.githubusercontent.com/31571941/31036433-7671d97a-a56c-11e7-9008-b4fda855fb58.png)
+![job_lookup](https://user-images.githubusercontent.com/31571941/31055288-ea436d46-a6c0-11e7-9e1a-17d9b71c8750.png)
 <br>
 Jobs Master Assigned:
 <br>
@@ -90,7 +90,7 @@ This page will allow you to start an interview
 Employee:
 <br>
 This page allow you to see the company name and city of the employee
-![employee](https://user-images.githubusercontent.com/31571941/31036428-76584a64-a56c-11e7-8e4f-78d69f10da84.png)
+![employee-lookup](https://user-images.githubusercontent.com/31571941/31055287-ea3f32ee-a6c0-11e7-8632-3f741f162cd5.png)
 <br>
 Schedule:
 <br>
