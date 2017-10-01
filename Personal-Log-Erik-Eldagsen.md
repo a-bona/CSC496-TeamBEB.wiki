@@ -21,5 +21,13 @@ Katelyn did this milestone group for this week and I will be the next one to do 
 
 Also, we clarify how the design of the pages should look and I have some ideas as I already told my teammates in the video conference but I have been and still sick and I did not have time to post them but I will do it before I have to do the next Milestone. I will post all this ideas in Aaron's document so we just have to write in just one document. Also, I will write all the detailed design to have everything ready before we have to turn in Milestone 4.
 
+Milestone 4.2:
+So, for this week we were assign to do all the pages from our project. The assignments were the next ones: 
+-Me: Login, Customer, Customer Master, Settings.
+-Aaron: Dashboard, Employee, Employee Master.
+-Katelyn: Schedule, Jobs, Jobs Master.
 
+My person homework was to get all together and make Detailed Design assignment.
+We have did all the pages and they looked pretty nice. By today I have been modifying almost all the pages to align them and make all button and labels consistently to all the pages and the project design. Also, I have been updating Detailed Design assignment to have it update because not all the pages were update by Friday. 
 
+I think we are doing a really good job and we have to keep it up. 
