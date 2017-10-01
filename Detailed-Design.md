@@ -5,7 +5,7 @@ This page will allow you to log in with your username and password to the main a
 <br>
 Dashboard:
 <br>
-This page will allow you to see a summary of information of Applicants, Jobs and Placements.
+This page will allow you to navigate to Employee, Customer, Jobs, and Schedule pages. Also, you will be able to see a summary of information of Applicants, Jobs and Placements.
 ![dashboard](https://user-images.githubusercontent.com/31571941/31055276-ea14f48e-a6c0-11e7-970b-f45688c79f39.png)
 <br>
 Jobs:
