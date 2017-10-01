@@ -10,7 +10,7 @@ This page will allow you to see a summary of information of Applicants, Jobs and
 <br>
 Jobs:
 <br>
-This is the main page of Jobs. Here you will find jobs offers with a detailed information of Company name and City.
+This is the main page of Jobs. Here you will find jobs offers with a detailed information of Job Name, Company Name, City, and State.
 ![job_lookup](https://user-images.githubusercontent.com/31571941/31055288-ea436d46-a6c0-11e7-9e1a-17d9b71c8750.png)
 <br>
 Jobs Master Assigned:
