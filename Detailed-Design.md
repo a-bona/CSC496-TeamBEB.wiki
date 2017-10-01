@@ -30,6 +30,7 @@ This page will allow you to enter all kind of job description required.
 <br>
 Jobs Master History:
 <br>
+This page will show you all kind of history information of Type, Date, User, and Comments of a Job and also lets you write some comments.
 ![jobs_master_-_history](https://user-images.githubusercontent.com/31571941/31055292-ea552ac2-a6c0-11e7-9533-e27ef77fa13d.png)
 <br>
 Customer Master Main:
