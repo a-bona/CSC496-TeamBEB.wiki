@@ -28,6 +28,10 @@ Jobs Master Description:
 This page will allow you to enter all kind of job description required.
 ![jobs_master_-_description](https://user-images.githubusercontent.com/31571941/31055290-ea4bdf62-a6c0-11e7-9435-e7e4627d0260.png)
 <br>
+Jobs Master History:
+<br>
+![jobs_master_-_history](https://user-images.githubusercontent.com/31571941/31055292-ea552ac2-a6c0-11e7-9533-e27ef77fa13d.png)
+<br>
 Customer Master Main:
 <br>
 This page will allow you to set up all your contact information and contacts already listed.
