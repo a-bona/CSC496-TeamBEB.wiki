@@ -1,3 +1,26 @@
+10/6/17
+# Team Progress
+* Completed all remaining page designs on Mockflow.
+* Created project with bootstrap and pushed to repo. Contains all BS files, index file and 2nd css file. Index file has all necessary links: BS minified css/js files, jQuery, and 2nd css file. 
+* Frontend of login page created. 
+* Created most of DB schema. 
+* Katelyn reviewed and analyzed UI design and her and I discussed. 
+
+# Individual Progress
+* Created task list and sent to team members.
+* Designed UI for one page on Mockflow. This page is for viewing past employers and adding reference info. 
+* Created project with bootstrap and pushed to repo.
+* Designed most of DB schema.
+* Programmed frontend of login page.
+* Sent bootstrap example to team for learning purposes.
+* Added notes to mockflow to provide additional explanation. 
+
+Team Tasks
+* Program customer lookup  and customer master-main pages. 
+* Duplicate and modify customer pages for several other pages.
+* Complete DB schema and generate scripts.  
+ 
+
 9/29/17
 # Individual Progress
 * Created document with most of the information that will be stored in the software along with detailed recommendations on how to store the info (e.g textbook, dropdown, table) and design all subpages. 
