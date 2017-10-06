@@ -15,7 +15,7 @@
 * Sent bootstrap example to team for learning purposes.
 * Added notes to mockflow to provide additional explanation. 
 
-Team Tasks
+# Team Tasks
 * Program customer lookup  and customer master-main pages. 
 * Duplicate and modify customer pages for several other pages.
 * Complete DB schema and generate scripts.  
