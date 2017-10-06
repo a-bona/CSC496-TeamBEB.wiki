@@ -37,3 +37,18 @@ Personal Accomplishments: Completed the design for Schedule, Jobs, and Jobs Mast
 Group Goals for Next Week: Start the development phase for the application.
 
 Personal Goals for Next Week: Contribute to whatever is needed for the development phase of the application. The group wanted to complete one page together to get the basic structure/code of one page, and then break off to complete other pages independently.
+## Week 9/30/17-10/6/17
+
+Team Progress:
+* Completion of all remaining page designs on MockFlow
+* Created the project with bootstrap
+* The basics of the login page have been completed
+
+Personal Accomplishments:
+* Agreed to the task list provided by Aaron. Completion was in time so group members could approve/disapprove before Friday.
+* Created several of the additional pages on MockFlow.
+* Looked over the entire UI design to make sure everything that is needed is present.
+
+Team Tasks:
+* Program Customer Lookup and Customer Master - Main pages. Duplicate and alter these pages for the other pages that the program needs.
+* Work on the Database for the program.
