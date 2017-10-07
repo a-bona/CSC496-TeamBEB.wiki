@@ -49,6 +49,9 @@ Personal Accomplishments:
 * Created several of the additional pages on MockFlow.
 * Looked over the entire UI design to make sure everything that is needed is present.
 
-Team Tasks:
+Team Goals for Next Week:
 * Program Customer Lookup and Customer Master - Main pages. Duplicate and alter these pages for the other pages that the program needs.
 * Work on the Database for the program.
+
+Personal Goals for Next Week:
+* Help in design for the original Customer pages, duplicate the design of those pages to create new pages.
