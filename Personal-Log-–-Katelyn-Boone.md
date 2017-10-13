@@ -55,3 +55,21 @@ Team Goals for Next Week:
 
 Personal Goals for Next Week:
 * Help in design for the original Customer pages, duplicate the design of those pages to create new pages.
+
+
+## Week 10/7/17-10/13/17
+Team Progress:
+* Completion of several major pages including all of the lookup pages
+* Database Schema is complete
+
+Personal Accomplishments:
+* Agreed to the task list provided by Aaron. However, after communicating on Slack I was unable to fulfill my tasks on time because I had technical difficulties with bootstrap. Aaron tried helping me with the problem I was facing, and ended up working on the design of my pages. The next day I figured out the problem, and continued to make progression towards the project.
+* Created the Customer Master - Main page, and will complete more over the weekend so we can make progress next week.
+
+Team Goals for Next Week:
+* Program the remaining big pages. Duplicate and alter these pages for the other pages that the program needs.
+* Make as much progression as possible.
+
+Personal Goals for Next Week:
+* Help in design for the remaining pages, offer my help in any way.
+
