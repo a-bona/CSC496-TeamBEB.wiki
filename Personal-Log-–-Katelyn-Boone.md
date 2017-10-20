@@ -73,3 +73,16 @@ Team Goals for Next Week:
 Personal Goals for Next Week:
 * Help in design for the remaining pages, offer my help in any way.
 
+## Week 10/14/17-10/20/17
+Team Progress:
+* The group members worked individually on some of the pages
+
+Personal Accomplishments:
+* Created the remaining job pages
+
+Team Goals for Next Week:
+* Program the remaining big pages. Duplicate and alter these pages for the other pages that the program needs.
+* Make as much progression as possible.
+
+Personal Goals for Next Week:
+* Help in design for the remaining pages, offer my help in any way.
