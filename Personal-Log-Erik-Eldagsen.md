@@ -31,3 +31,24 @@ My person homework was to get all together and make Detailed Design assignment.
 We have did all the pages and they looked pretty nice. By today I have been modifying almost all the pages to align them and make all button and labels consistently to all the pages and the project design. Also, I have been updating Detailed Design assignment to have it update because not all the pages were update by Friday. 
 
 I think we are doing a really good job and we have to keep it up. 
+
+9/28/17:
+
+Team Progress:
+We have finished all the front end for lookup, login and master pages with the help of bootstrap. Also, Aaron was working on the DB schema.
+
+Individual progress:
+I have finished all the front end for the customer pages. Also, I have been working and I already have the code for the login and register pages and to navigate from one page to the other one. I still have to implement it because we do not have the DB finished and I am focusing on have all the front end. 
+
+Team Task: 
+Work on the frond end of lookup and master pages.
+
+10/8/17:
+Team Progress:
+Continue working on front end of all the pages. Also, finished all the mock flow pages.
+
+Individual progress:
+Dr. Li suggested me to start working with LAMP. So, I installed and have it ready to start with backend when we finish the DB.
+
+Team Task: 
+Keep working on the front end and DB schema
