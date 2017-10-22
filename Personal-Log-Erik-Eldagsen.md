@@ -44,6 +44,7 @@ Team Task:
 Work on the frond end of lookup and master pages.
 
 10/8/17:
+
 Team Progress:
 Continue working on front end of all the pages. Also, finished all the mock flow pages.
 
