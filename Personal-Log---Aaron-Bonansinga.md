@@ -1,3 +1,17 @@
+10/23/17
+
+# Individual Progression
+* Completed frontend of login, customer lookup, jobs lookup, and employee lookup.
+* Completed DB schema and scripts.
+
+# Team Progression
+* Completed frontend of login, all three lookup pages, and all three master-main pages. 
+
+# Team Tasks
+* Continue completing frontend for remaining pages.
+* Add backend for login and lookup pages. 
+ 
+
 10/6/17
 # Team Progress
 * Completed all remaining page designs on Mockflow.
