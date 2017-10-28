@@ -1,3 +1,16 @@
+10/27/17
+# Individual Progression
+* Researched responsive design techniques and experimented. 
+* Provided DB schema/scripts and requested review. 
+
+# Team Progression
+* Frontend of customer, jobs and employee pages.
+* Review DB schema/scripts. 
+ 
+# Team Goals
+* Complete frontend of dashboard, schedule and lookup forms for adding employees, jobs and customers. 
+* Complete backend of login,lookup pages and lookup forms. 
+
 10/23/17
 
 # Individual Progression
