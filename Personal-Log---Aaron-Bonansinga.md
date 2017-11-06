@@ -1,3 +1,18 @@
+11/4/17
+# Individual Progression
+* Frontend and backend of pages for adding employees, customers and jobs.
+* Frontend of Dashboard.
+
+# Team Progression
+* Preliminary frontend/backend of add users page and backend of login. 
+* All individual tasks listed above. 
+
+# Team Goals
+* Finish backend of lookup pages
+* Finish frontend of dashboard without one advanced feature - graphs for displaying various metrics such as applicant volume across time. 
+* Finish pages for adding employees, customers and jobs. 
+* Begin work on scheduling page.  
+
 10/27/17
 # Individual Progression
 * Researched responsive design techniques and experimented. 
