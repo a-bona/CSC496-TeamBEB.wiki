@@ -102,3 +102,17 @@ Team Goals for Next Week:
 
 Personal Goals for Next Week:
 * Help in design for the remaining pages, offer my help in any way.
+
+## Week 10/28/17-11/3/17
+Team Progress:
+* There was a huge miscommunication. Nothing was accomplished.
+
+Personal Accomplishments:
+* There was nothing accomplished this week because the group was waiting for Erik to finish the backend. He misunderstood his assigned task, and since he didn't complete those, we didn't accomplish anything.
+
+Team Goals for Next Week:
+* Complete as much as possible.
+
+Personal Goals for Next Week:
+* Once Erik's design is complete, alter his code for the remaining pages.
+
