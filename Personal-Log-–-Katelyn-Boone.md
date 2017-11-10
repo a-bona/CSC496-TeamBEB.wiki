@@ -116,3 +116,16 @@ Team Goals for Next Week:
 Personal Goals for Next Week:
 * Once Erik's design is complete, alter his code for the remaining pages.
 
+## Week 11/4/17-11/10/17
+Team Progress:
+* Still limited communication. Aaron sent out a task list to get group members working on specific tasks. There has been no response from Erik.
+
+Personal Accomplishments:
+* Talked to Aaron about the task list, agreed to work on the Dashboard page. Still waiting on Erik so we can complete other pages.
+
+Team Goals for Next Week:
+* Complete as much as possible.
+
+Personal Goals for Next Week:
+* Complete Dashboard and remaining pages that need to be done, after the code is received from Erik.
+
