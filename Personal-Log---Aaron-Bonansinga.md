@@ -1,3 +1,19 @@
+11/11/17
+# Individual Progression
+* Completed frontend and backend of pages for adding employees, customers and jobs. Also, 100% responsive. 
+* Worked on DB scripts. Made improvements and searched for solution to fix foreign key constraints. 
+
+# Team Progression 
+* Backend of lookup pages.
+* Frontend of dashboard.
+* All of my tasks.
+
+# Team Goals
+* Frontend and backend of scheduling page.
+* Convert pages to php and add login validation. 
+* Testing. 
+* Evaluate next stages of project and assign sub-pages.   
+
 11/4/17
 # Individual Progression
 * Frontend and backend of pages for adding employees, customers and jobs.
