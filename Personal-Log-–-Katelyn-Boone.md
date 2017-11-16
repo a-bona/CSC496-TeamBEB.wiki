@@ -129,3 +129,16 @@ Team Goals for Next Week:
 Personal Goals for Next Week:
 * Complete Dashboard and remaining pages that need to be done, after the code is received from Erik.
 
+## Week 11/11/17-11/17/17
+Team Progress:
+* Still limited communication. This week there was no group meeting because Erik was confused on the time change.
+
+Personal Accomplishments:
+* Completed the Dashboard page.
+
+Team Goals for Next Week:
+* After receiving Erik's completed work, finish the remaining pages..with it being Thanksgiving Break this might have to continue to next week.
+
+Personal Goals for Next Week:
+* Complete pages. Try to finish as much as possible, but again since it is Thanksgiving Break, tasks might not be completed.
+
