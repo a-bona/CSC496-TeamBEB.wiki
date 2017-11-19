@@ -1,3 +1,13 @@
+11/19/17
+# Individual Progression
+* User manual
+* Providing solution and explanation for another team member's task. Solution allows a table row on a lookup page to be clicked and send the user to a master page with the primary id of that row.
+
+# Team Goals Across next two weeks
+* Complete user manual 
+* Complete backend of at least several customer, job and employee master pages.
+* Complete Scheduling page.
+
 11/11/17
 # Individual Progression
 * Completed frontend and backend of pages for adding employees, customers and jobs. Also, 100% responsive. 
