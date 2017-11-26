@@ -53,3 +53,47 @@ Dr. Li suggested me to start working with LAMP. So, I installed and have it read
 
 Team Task: 
 Keep working on the front end and DB schema
+
+10/24/17:
+
+Team Progress:
+Finished frontend of login page LookupPages and complete the DB.
+
+Individual progress:
+Work on front end of register page and all customerMaster
+
+Team Task: 
+Keep working on the front end
+
+10/31/17:
+
+Team Progress:
+I did not get any email that Aaron was sick and we were not going to do the Hangouts meeting
+
+Individual progress:
+Working on the front end of all employeeBackground pages because the DB had some problems with the foreign keys
+
+Team Task: 
+Finish most of the front end pages
+
+11/10/17:
+
+Team Progress:
+Aaron made a task list for each of use to complete.
+
+Individual progress:
+Working on back end of Lookup pages
+
+Team Task: 
+Finish front end pages and backend of Lookup pages
+
+11/16/17:
+
+Team Progress:
+We did not have Hangouts meeting because I was confused on the change time and I was waiting and no-one was there.
+
+Individual progress:
+Almost done with backend of lookup and master pages
+
+Team Task: 
+Complete the pages with backend and front end
