@@ -142,3 +142,20 @@ Team Goals for Next Week:
 Personal Goals for Next Week:
 * Complete pages. Try to finish as much as possible, but again since it is Thanksgiving Break, tasks might not be completed.
 
+## Week 11/20/17-12/1/17
+Team Progress:
+* This week was merged with last week due to thanksgiving.
+* Erik uploaded the pages that he was assigned to complete. On viewing those it was decided that his 'completion' of the pages was unsatisfactory. Aaron and I are going to try our hardest to fix these pages.
+
+Personal Accomplishments:
+* Tried to compile the pages, but there wasn't much to compile because the pages were not completed.
+* Gathered the pages and made sure that links were active.
+
+Team Goals for Next Week:
+* Finish as much as we can, so that the application shows some functionality.
+* Correct the pages that Erik made.
+
+Personal Goals for Next Week:
+* Complete the User Authentication of pages. 
+* Create and fix the login, register, and logout pages.
+* Assist Aaron in any way possible to have the main functionality working so that we can present at the end of the week.
