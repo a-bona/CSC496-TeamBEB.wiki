@@ -1,3 +1,12 @@
+11/4/17
+# Individual Progression
+* Completed user manual
+* Provided nearly entire backend of lookup pages and provided instructions to Erik to finish. 
+
+# Team Progression
+* fixed and rewrote login, registration, logout and user auth. 
+* Completed part of backend of Customer master pages. 
+
 11/19/17
 # Individual Progression
 * User manual
