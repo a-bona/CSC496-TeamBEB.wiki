@@ -97,3 +97,14 @@ Almost done with backend of lookup and master pages
 
 Team Task: 
 Complete the pages with backend and front end
+
+12/05/17:
+
+Team Progress:
+I uploaded the pages were assigned to me 2 days later. Complete lookup, master and customer pages tested. 
+
+Individual progress:
+Complete my pages. Put all together and make it work.
+
+Team Task: 
+Complete a workflow from add to lookup to master pages.
